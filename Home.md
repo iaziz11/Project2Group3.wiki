@@ -1,8 +1,8 @@
-Welcome to the Project2Group3 wiki!
-CS 651
-
-Group members:
-Atharva Ambade
-Imran Aziz
-Ashray Desai
-Manav Dimplekumar Patel
+Welcome to the Project2Group3 wiki!</br>
+CS 651</br>
+</br>
+Group members:</br>
+Atharva Ambade</br>
+Imran Aziz</br>
+Ashray Desai</br>
+Manav Dimplekumar Patel</br>
